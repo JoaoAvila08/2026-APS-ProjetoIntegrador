@@ -24,7 +24,17 @@ Seu objetivo é reduzir o tempo gasto na preparação das imagens e facilitar o 
 - [ ] 3.3 — Arquitetura do Sistema
 - [x] 4.2.2 — Casos de Uso
 - [x] 4.2.3 — Classes
-- [ ] 4.2.4 — Sequência
-- [ ] 4.2.5 — Atividade
-- [ ] 4.2.6 — Banco de Dados
-- [ ] 4.2.7 — Design de Interface
+- [x ] 4.2.4 — Sequência
+- [x ] 4.2.5 — Atividade
+- [x ] 4.2.6 — Banco de Dados
+- [ x] 4.2.7 — Design de Interface
+
+Demonstração
+
+Tela principal — Montagem
+
+
+
+Uso de Inteligência Artificial
+
+A inteligência artificial foi utilizada como ferramenta de apoio na elaboração e revisão da documentação
